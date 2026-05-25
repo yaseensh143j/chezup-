@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chezup – Premium Fast Food Restaurant in Lahore. Burgers, Pizzas, Wraps, Fries & More." />
+  <title>Chezup – Taste the Heat</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">CHEZUP</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-tagline">Taste the Heat</p>
+    </div>
+  </div>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">CHEZUP<span class="logo-dot">.</span></a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#specials" class="nav-link">Deals</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <a href="#menu" class="nav-cta">Order Now</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#home" class="mob-link">Home</a></li>
+        <li><a href="#about" class="mob-link">About</a></li>
+        <li><a href="#menu" class="mob-link">Menu</a></li>
+        <li><a href="#specials" class="mob-link">Deals</a></li>
+        <li><a href="#contact" class="mob-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="home" class="hero">
+    <!-- Animated background particles -->
+    <div class="hero-bg">
+      <div class="particle" style="--x:10%;--y:20%;--s:6px;--d:3s"></div>
+      <div class="particle" style="--x:80%;--y:15%;--s:4px;--d:5s"></div>
+      <div class="particle" style="--x:60%;--y:70%;--s:8px;--d:4s"></div>
+      <div class="particle" style="--x:30%;--y:80%;--s:5px;--d:6s"></div>
+      <div class="particle" style="--x:90%;--y:50%;--s:3px;--d:4.5s"></div>
+      <div class="particle" style="--x:20%;--y:55%;--s:7px;--d:3.5s"></div>
+    </div>
+
+    <!-- Glowing orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">🔥 Lahore's Hottest Fast Food</div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">BOLD</span>
+        <span class="title-line accent-line">FLAVORS,</span>
+        <span class="title-line">REAL HEAT.</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Burgers crafted with fire. Fries kissed with spice.<br />
+        Every bite is a story — <em>yours to tell.</em>
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-primary">
+          <span>Explore Menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#specials" class="btn btn-ghost">Today's Deals</a>
+      </div>
+      <!-- Stats row -->
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="50">0</span><span>+</span>
+          <p>Menu Items</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="10000">0</span><span>+</span>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span><span>.9★</span>
+          <p>Avg Rating</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3D floating food card -->
+    <div class="hero-visual">
+      <div class="food-card-3d">
+        <div class="food-card-inner">
+          <div class="food-emoji-big">🍔</div>
+          <div class="food-glow"></div>
+          <div class="floating-badge badge-top">NEW</div>
+          <div class="floating-badge badge-bottom">🔥 Spicy</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE STRIP ============ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🍔 Signature Burgers</span><span>•</span>
+      <span>🍕 Cheesy Pizzas</span><span>•</span>
+      <span>🌯 Loaded Wraps</span><span>•</span>
+      <span>🍟 Crispy Fries</span><span>•</span>
+      <span>🍗 Hot Wings</span><span>•</span>
+      <span>🥤 Chilled Drinks</span><span>•</span>
+      <span>🍰 Sweet Desserts</span><span>•</span>
+      <span>🍔 Signature Burgers</span><span>•</span>
+      <span>🍕 Cheesy Pizzas</span><span>•</span>
+      <span>🌯 Loaded Wraps</span><span>•</span>
+      <span>🍟 Crispy Fries</span><span>•</span>
+      <span>🍗 Hot Wings</span><span>•</span>
+      <span>🥤 Chilled Drinks</span><span>•</span>
+      <span>🍰 Sweet Desserts</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="about-section section">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left visual -->
+        <div class="about-visual reveal-left">
+          <div class="about-card glass-card">
+            <div class="about-emoji">🔥</div>
+            <h3>Born in Lahore</h3>
+            <p>Started with a single grill and a dream to make the city's boldest burgers.</p>
+          </div>
+          <div class="about-card glass-card card-offset">
+            <div class="about-emoji">⚡</div>
+            <h3>Speed & Quality</h3>
+            <p>Fresh ingredients. Fast service. Every single time.</p>
+          </div>
+          <div class="about-floating-img">🍔</div>
+        </div>
+
+        <!-- Right text -->
+        <div class="about-text reveal-right">
+          <div class="section-tag">Who We Are</div>
+          <h2 class="section-title">We Don't Just<br /><span class="accent">Make Food.</span><br />We Make Moments.</h2>
+          <p class="about-desc">
+            Chezup is Lahore's favorite destination for people who refuse to settle for average. Every burger is handcrafted, every pizza is stone-baked, and every fry basket is fried to golden perfection.
+          </p>
+          <p class="about-desc">
+            From spicy wings to creamy pastas — our menu is built for the bold. Come hungry. Leave happy. Come back tomorrow.
+          </p>
+          <div class="about-features">
+            <div class="feature-pill">✅ Halal Certified</div>
+            <div class="feature-pill">🚀 Fast Delivery</div>
+            <div class="feature-pill">🌿 Fresh Ingredients</div>
+            <div class="feature-pill">💳 Easy Payment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU SECTION ============ -->
+  <section id="menu" class="menu-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Our Menu</div>
+        <h2 class="section-title">Choose Your<br /><span class="accent">Craving</span></h2>
+        <p class="section-sub">From fire-grilled burgers to cheesy pizza — there's something for every appetite.</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="menu-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="burgers">Burgers</button>
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+        <button class="filter-btn" data-filter="wraps">Wraps</button>
+        <button class="filter-btn" data-filter="sides">Sides</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- Burgers -->
+        <div class="menu-card glass-card reveal" data-category="burgers">
+          <div class="menu-emoji">🍔</div>
+          <div class="menu-badge hot">🔥 Bestseller</div>
+          <h3 class="menu-name">Chezup Classic</h3>
+          <p class="menu-desc">Double beef patty, cheddar, lettuce, tomato, signature chezup sauce</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 650</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="burgers">
+          <div class="menu-emoji">🍔</div>
+          <div class="menu-badge spicy">🌶 Spicy</div>
+          <h3 class="menu-name">Inferno Burger</h3>
+          <p class="menu-desc">Crispy fried chicken, ghost pepper sauce, jalapeños, pickles, coleslaw</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 750</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="burgers">
+          <div class="menu-emoji">🍔</div>
+          <div class="menu-badge new">✨ New</div>
+          <h3 class="menu-name">Smoky BBQ Stack</h3>
+          <p class="menu-desc">Grilled beef, BBQ sauce, crispy onion rings, smoked cheddar</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 850</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="burgers">
+          <div class="menu-emoji">🍗</div>
+          <h3 class="menu-name">Zinger Royale</h3>
+          <p class="menu-desc">Juicy fried chicken fillet, mayo, lettuce, in a toasted sesame bun</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 550</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <!-- Pizza -->
+        <div class="menu-card glass-card reveal" data-category="pizza">
+          <div class="menu-emoji">🍕</div>
+          <div class="menu-badge hot">🔥 Fan Fave</div>
+          <h3 class="menu-name">Crown Crust Pizza</h3>
+          <p class="menu-desc">Stuffed crust, mozzarella, chicken tikka, peppers, olives</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 1,200</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="pizza">
+          <div class="menu-emoji">🍕</div>
+          <h3 class="menu-name">Chezup Margherita</h3>
+          <p class="menu-desc">Classic tomato base, fresh mozzarella, basil, extra virgin olive oil</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 900</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <!-- Wraps -->
+        <div class="menu-card glass-card reveal" data-category="wraps">
+          <div class="menu-emoji">🌯</div>
+          <div class="menu-badge new">✨ New</div>
+          <h3 class="menu-name">Spicy Grilled Wrap</h3>
+          <p class="menu-desc">Grilled chicken, green chutney, crispy veggies, chili mayo</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 480</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="wraps">
+          <div class="menu-emoji">🌯</div>
+          <h3 class="menu-name">Bazooka Roll</h3>
+          <p class="menu-desc">Crispy chicken strips, jalapeño, signature sauce, pickles, soft paratha</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 420</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <!-- Sides -->
+        <div class="menu-card glass-card reveal" data-category="sides">
+          <div class="menu-emoji">🍟</div>
+          <div class="menu-badge hot">🔥 Popular</div>
+          <h3 class="menu-name">Loaded Cheesy Fries</h3>
+          <p class="menu-desc">Golden fries drowned in cheddar cheese sauce & jalapeños</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 350</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="sides">
+          <div class="menu-emoji">🍗</div>
+          <h3 class="menu-name">Hot Wings (6 pcs)</h3>
+          <p class="menu-desc">Crispy wings tossed in fiery buffalo sauce, served with ranch dip</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 680</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="sides">
+          <div class="menu-emoji">🧆</div>
+          <h3 class="menu-name">Chicken Nuggets (8 pcs)</h3>
+          <p class="menu-desc">Juicy inside, crispy outside, served with ketchup & BBQ dip</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 450</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-card glass-card reveal" data-category="drinks">
+          <div class="menu-emoji">🥤</div>
+          <h3 class="menu-name">Signature Shake</h3>
+          <p class="menu-desc">Thick milkshake – Oreo, Chocolate, Strawberry, or Mango</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 380</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="drinks">
+          <div class="menu-emoji">🧃</div>
+          <h3 class="menu-name">Fresh Lemonade</h3>
+          <p class="menu-desc">Chilled lemon juice with mint, soda & a hint of chili salt</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 220</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card glass-card reveal" data-category="desserts">
+          <div class="menu-emoji">🍰</div>
+          <div class="menu-badge new">✨ New</div>
+          <h3 class="menu-name">Lotus Milk Cake</h3>
+          <p class="menu-desc">Soft milk cake soaked in lotus biscoff syrup, topped with cream</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 320</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="menu-card glass-card reveal" data-category="desserts">
+          <div class="menu-emoji">🍫</div>
+          <h3 class="menu-name">Chocolate Lava Cake</h3>
+          <p class="menu-desc">Warm chocolate cake with a molten center, served with vanilla ice cream</p>
+          <div class="menu-footer">
+            <span class="menu-price">Rs. 350</span>
+            <button class="add-btn">+ Add</button>
+          </div>
+        </div>
+
+      </div><!-- /menu-grid -->
+    </div>
+  </section>
+
+  <!-- ============ SPECIALS / DEALS SECTION ============ -->
+  <section id="specials" class="specials-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Hot Deals</div>
+        <h2 class="section-title">Today's<br /><span class="accent">Special Offers</span></h2>
+      </div>
+
+      <div class="deals-grid">
+        <div class="deal-card glass-card reveal">
+          <div class="deal-badge">DEAL 1</div>
+          <div class="deal-emoji">🍔🍟🥤</div>
+          <h3>Solo Meal Deal</h3>
+          <p>1 Zinger Burger + Regular Fries + 345ml Drink</p>
+          <div class="deal-price">
+            <span class="old-price">Rs. 900</span>
+            <span class="new-price">Rs. 699</span>
+          </div>
+          <button class="btn btn-primary deal-btn">Grab Deal</button>
+        </div>
+
+        <div class="deal-card glass-card reveal featured-deal">
+          <div class="deal-badge featured-badge">⭐ BEST VALUE</div>
+          <div class="deal-emoji">🍔🍔🍟🍟🥤🥤</div>
+          <h3>Couple Combo</h3>
+          <p>2 Classic Burgers + 2 Large Fries + 2 Drinks</p>
+          <div class="deal-price">
+            <span class="old-price">Rs. 2,200</span>
+            <span class="new-price">Rs. 1,549</span>
+          </div>
+          <button class="btn btn-primary deal-btn">Grab Deal</button>
+        </div>
+
+        <div class="deal-card glass-card reveal">
+          <div class="deal-badge">DEAL 3</div>
+          <div class="deal-emoji">🍕🍔🍗🥤</div>
+          <h3>Family Fiesta</h3>
+          <p>1 Large Pizza + 2 Burgers + 6 Wings + 1.5L Drink</p>
+          <div class="deal-price">
+            <span class="old-price">Rs. 4,000</span>
+            <span class="new-price">Rs. 2,799</span>
+          </div>
+          <button class="btn btn-primary deal-btn">Grab Deal</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES SECTION ============ -->
+  <section class="features-section section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card glass-card reveal">
+          <div class="feature-icon">🛵</div>
+          <h3>Fast Delivery</h3>
+          <p>Your food delivered hot in under 30 minutes anywhere in Lahore.</p>
+        </div>
+        <div class="feature-card glass-card reveal">
+          <div class="feature-icon">🌿</div>
+          <h3>Fresh Daily</h3>
+          <p>Ingredients sourced fresh every morning. No frozen, no compromise.</p>
+        </div>
+        <div class="feature-card glass-card reveal">
+          <div class="feature-icon">✅</div>
+          <h3>100% Halal</h3>
+          <p>All meat is halal certified. We believe in honest food.</p>
+        </div>
+        <div class="feature-card glass-card reveal">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Questions? Our team is always here to help you order right.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Reviews</div>
+        <h2 class="section-title">What Lahore<br /><span class="accent">Is Saying</span></h2>
+      </div>
+      <div class="testimonials-track">
+        <div class="testimonial-card glass-card">
+          <div class="stars">★★★★★</div>
+          <p>"The Inferno Burger literally set my mouth on fire and I loved every second. Best burger in Lahore, no debate."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">A</div>
+            <span>Ahmed K. — Gulberg</span>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ordered the Family Fiesta deal for 5 people. Everyone was full and happy. Great value and delivery was super fast!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">S</div>
+            <span>Sara M. — DHA Phase 5</span>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card">
+          <div class="stars">★★★★☆</div>
+          <p>"Lotus Milk Cake is unreal. Come for the burger, stay for the dessert. Will definitely be back."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">Z</div>
+            <span>Zain R. — Bahria Town</span>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card">
+          <div class="stars">★★★★★</div>
+          <p>"Chezup has ruined every other burger for me. Their sauce is next level. Cheesy fries are addictive!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">F</div>
+            <span>Fatima N. — Model Town</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="contact-section section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info reveal-left">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Find Us.<br /><span class="accent">Feed Yourself.</span></h2>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <p>Main Blvd, Lahore, Pakistan</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Phone / WhatsApp</strong>
+                <p>+92 300 0000000</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕐</span>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Daily: 11:00 AM – 2:00 AM</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@chezup.pk</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">Facebook</a>
+            <a href="#" class="social-btn">WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap reveal-right">
+          <div class="glass-card contact-form-card">
+            <h3>Send us a Message</h3>
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+92 300 0000000" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Feedback, catering inquiry, or just say hi!" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+              </button>
+              <div id="formSuccess" class="form-success hidden">
+                ✅ Message sent! We'll get back to you soon.
+              </div>
+              <div id="formError" class="form-error hidden">
+                ❌ Something went wrong. Please try again.
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">CHEZUP<span class="logo-dot">.</span></div>
+          <p>Lahore's boldest fast food experience. Crafted with fire, served with passion.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Deals</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Menu Highlights</h4>
+          <ul>
+            <li><a href="#menu">Burgers</a></li>
+            <li><a href="#menu">Pizzas</a></li>
+            <li><a href="#menu">Wraps</a></li>
+            <li><a href="#menu">Hot Wings</a></li>
+            <li><a href="#menu">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Follow Us</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">WhatsApp</a></li>
+            <li><a href="#">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Chezup. All rights reserved.</p>
+        <p>Made with 🔥 in Lahore, Pakistan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
